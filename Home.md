@@ -8,3 +8,9 @@ cout << boolalpha;
 cout << true << endl;
 ...
 ```
+
+## view names from macros
+```
+#define MAC(x)\
+   #x << "=" << x
+```
