@@ -20,3 +20,10 @@ cout << true << endl;
 __LINE__
 __FILE__
 ```
+
+## multiline macros
+```
+#define MAC(x)    { \
+   #x << "=" << x   \
+}
+```
