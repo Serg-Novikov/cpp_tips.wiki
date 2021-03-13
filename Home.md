@@ -14,3 +14,9 @@ cout << true << endl;
 #define MAC(x)\
    #x << "=" << x
 ```
+
+## view file name and line number
+```
+__LINE__
+__FILE__
+```
